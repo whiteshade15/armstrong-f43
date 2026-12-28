@@ -1,0 +1,17 @@
+v=11 shape=3,3,3,2 N=11 K=10 pairs=55  N*K=110 2*pairs=110  MINSH=1 E=0 excess-pruning=1
+candidate partitions: 15400
+orbits of partitions under Stab(P0): 42
+jobs (P1 representatives): 7
+job 0/7 P1=1 orbit=1296 share=1 cap=1 live0=1256 nodes=17219 sol=0
+job 1/7 P1=571 orbit=1296 share=1 cap=1 live0=1250 nodes=21080 sol=0
+job 2/7 P1=572 orbit=648 share=1 cap=1 live0=1238 nodes=21296 sol=0
+job 3/7 P1=623 orbit=648 share=1 cap=1 live0=1238 nodes=21341 sol=0
+job 4/7 P1=645 orbit=324 share=1 cap=1 live0=1262 nodes=22523 sol=0
+job 5/7 P1=2361 orbit=324 share=1 cap=1 live0=1262 nodes=22542 sol=0
+job 6/7 P1=6319 orbit=36 share=1 cap=1 live0=1404 nodes=39685 sol=0
+TOTAL part 0/1: solutions(with multiplicity over P1 choices)=0 nodes=165686
+WEIGHTED sum_jobs sol*orbit = 0 ; in -noexcess or -allp1 mode this equals (N-1) * #(solutions containing P0), i.e. #solutions containing P0 = 0 rem 0
+
+real	0m1.089s
+user	0m1.082s
+sys	0m0.000s

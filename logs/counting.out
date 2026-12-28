@@ -1,0 +1,7 @@
+brute-force column minimum == balanced formula for m<=40
+m 11 min agreements per column (10, [(2, 3, 3, 3)]) -> 11*min = 110 ; m(m-1) = 110
+m 12 min agreements per column (12, [(3, 3, 3, 3)]) -> 11*min = 132 ; m(m-1) = 132
+n = 11 : feasible m (m<=20000) = [11, 12]
+n = 12 : feasible m (m<=20000) = []
+n = 13 : feasible m (m<=20000) = []
+n = 14 : feasible m (m<=20000) = []

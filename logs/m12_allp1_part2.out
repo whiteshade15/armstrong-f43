@@ -1,0 +1,7 @@
+v=12 shape=3,3,3,3 N=11 K=12 pairs=66  N*K=132 2*pairs=132  MINSH=1 E=2 excess-pruning=1
+candidate partitions: 15400
+orbits of partitions under Stab(P0): 12
+jobs (P1 representatives): 5
+job 2/5 P1=25 orbit=648 share=3 cap=3 live0=996 nodes=271088 sol=0
+TOTAL part 2/4: solutions(with multiplicity over P1 choices)=0 nodes=271088
+WEIGHTED sum_jobs sol*orbit = 0 ; in -noexcess or -allp1 mode this equals (N-1) * #(solutions containing P0), i.e. #solutions containing P0 = 0 rem 0

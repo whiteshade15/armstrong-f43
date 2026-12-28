@@ -1,0 +1,17 @@
+v=10 shape=4,2,2,2 N=10 K=9 pairs=45  N*K=90 2*pairs=90  MINSH=1 E=0 excess-pruning=1
+candidate partitions: 3150
+orbits of partitions under Stab(P0): 25
+jobs (P1 representatives): 4
+TOTAL part 0/1: solutions(with multiplicity over P1 choices)=36 nodes=5563
+WEIGHTED sum_jobs sol*orbit = 10368 ; in -noexcess or -allp1 mode this equals (N-1) * #(solutions containing P0), i.e. #solutions containing P0 = 1152 rem 0
+FIRST SOLUTION as words (rows=points, columns=classes):
+0000000000
+0110111111
+0221210222
+0332122032
+1310303322
+1303221201
+2320032213
+2223101330
+3131103203
+3022331102
